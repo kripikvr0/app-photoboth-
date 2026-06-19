@@ -1,0 +1,6 @@
+{
+  "name": "Photoboth",
+  "description": "Aesthetic Photobooth & Pop-Art Comic Collage Creator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
